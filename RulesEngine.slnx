@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RulesEngine.Api/RulesEngine.Api.csproj" />
+  <Project Path="RulesEngine.Core/RulesEngine.Core.csproj" />
+  <Project Path="RulesEngine.Tests/RulesEngine.Tests.csproj" />
+</Solution>
